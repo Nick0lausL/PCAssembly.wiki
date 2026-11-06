@@ -16,3 +16,7 @@
 
 - Our Group is now in the phase of making the first visualisation of the project by sketching out with different ways how the project will look like and how it will function.
 - After our group has made sketches of how the project will look like we will test the project with 3-4 people and revise our project idea and visualisations.
+
+## Difficulties Encountered
+
+- No difficulties have been encountered yet.
