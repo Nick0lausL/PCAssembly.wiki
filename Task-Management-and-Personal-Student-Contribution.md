@@ -5,7 +5,7 @@ This page tracks the tasks, responsibilities, deadlines, and progress of the PCA
 ## Task Overview
 
 | Task | Assigned To | Status |
-| --- | --- |
+| --- | --- | --- |
 | Git hub repository Creation | Nikolai | Completed |
 | README Documentation | Nicholas | Completed |
 | Wiki Setup | Nicholas | Completed |
