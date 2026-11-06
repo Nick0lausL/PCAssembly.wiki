@@ -1,0 +1,18 @@
+## Weekly Progress
+
+# Week 1:
+
+- Our Group has decided and selected the Project idea.
+- Our group has created the repository and wiki for our project.
+- Emailed the Professor about the project idea chosen and invited him to our repository.
+
+# Week 2:
+
+- Our Group has started the research phase of the project. This includes searching for any existing products in websites books and any informational source. 
+- Also part of the research phase is recognising the users of our project by doing surveys or interviews and finding out important information that may affect the way we tackle and develop our project.
+- With all the data collected after our research we can decide on the functional and non functional requirements of our project.
+
+# Week 3:
+
+- Our Group is now in the phase of making the first visualisation of the project by sketching out with different ways how the project will look like and how it will function.
+- After our group has made sketches of how the project will look like we will test the project with 3-4 people and revise our project idea and visualisations.
