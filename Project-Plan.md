@@ -73,6 +73,7 @@ Phase 5 Finalisation:
 - README documentation prepared.
 - Wiki Home page created.
 - CPU replacement selected as the project task.
+- Research on existing products and their current pros and cons.
 
 
 
