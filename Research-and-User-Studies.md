@@ -22,3 +22,32 @@ Additional point: all of them cost quite some money. The good ones with a built-
 - Dangling Cables: To keep the glasses lightweight, many models offload their battery and processing power to a smartphone or pocket device via a USB-C cable. When you are leaning deeply over a PC case, a tethered cable can easily swing down and snag on heat sinks, fans, or memory modules.
 
 - Macro-Resolution Limits: While the cameras are great for general streaming and identifying large components, they may not have the extreme macro resolution required for a remote expert to clearly see if you have accidentally bent a microscopic pin inside the CPU socket.
+
+## User Research and Surveys
+
+# Users of the manuals:
+Users of these AR manuals or in general instruction manuals on CPUS are the people who need to change their current CPU and are willing to follow instructions to do so, because they don't know how to do it alone.
+
+# Survey questions and Answers:
+
+- Purpose: This survey aims to understand users experience, difficulties, and preferences when replacing a computer's CPU. The findings will help us design an interactive guidance system that is easy to understand, efficient, and safe.
+
+Questions:
+
+- Have you ever replaced or installed a CPU in a computer?
+- How difficult do you think replacing a CPU would be for you?
+- Which type of instructions would you prefer when replacing a CPU, hand written manuals or digitalised manuals?
+- What would be your biggest concern when replacing a CPU?
+- Which feature would you find most useful in an interactive CPU replacement guide?
+
+Answers:
+
+- 3/5 people said that they have never replaced or installed a CPU in a computer
+- 4/5 people said that they think it would be hard for them to replace or install a CPU as a lot of the tasks need precision and no mistakes.
+- 5/5 people said that they would rather have digitalised AR manuals rather than hand written because they find them very tedious and annoying to deal with and when you need help you have to find your way around things without help or feedback.
+- 2 people said safety, 2 people said being careful not to brake anything, 1 person said applying the correct amount of thermal paste on the CPU chip.
+- 3 people said that the feature they would find more useful is that during the replacement procedure of the CPU the AR manual will be able to highlight the different parts of the computer they need to remove in order to reach the CPU as well as warning them for any potential mistakes and dangers they might encounter. Another person said that the most important feature for them would me constant feedback so that they know that what they are doing is correct or wrong. The last person said that he would appreciate it if the AR manual could also have a feature that showed the required tools for the replacement of the CPU with the exact specifications on them.(For example if you need a screwdriver what type of screwdriver).
+
+
+
+
