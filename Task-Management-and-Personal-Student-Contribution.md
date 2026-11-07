@@ -10,8 +10,8 @@ This page tracks the tasks, responsibilities, deadlines, and progress of the PCA
 | README Documentation | Nicholas | Completed |
 | Wiki Setup | Nicholas | Completed |
 | Wiki Weekly updates | Group | Is done every end of week |
-| Define Users | Nicholas | In Progress |
-| User Surveys, Interviews | Nicholas | In Progress |
+| Define Users | Nicholas | Completed |
+| User Surveys, Interviews | Nicholas | Completed |
 | Defined Requirements | Mikhail | Completed |
 | Research on existing Instruction Manuals | Mikhail | Completed |
 | Presentation Slides | Hayder and Nikolai 50% each | Waiting till others are done |
