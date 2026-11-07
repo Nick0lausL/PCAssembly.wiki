@@ -26,7 +26,7 @@ Additional point: all of them cost quite some money. The good ones with a built-
 ## User Research and Surveys
 
 # Users of the manuals:
-Users of these AR manuals or in general instruction manuals on CPUS are the people who need to change their current CPU and are willing to follow instructions to do so, because they don't know how to do it alone.
+Individuals who want to replace or install a computer CPU and require guidance throughout the procedure. This includes beginners with limited hardware knowledge and users with previous computer maintenance experience.
 
 # Survey questions and Answers:
 
