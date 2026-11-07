@@ -13,6 +13,6 @@ This page tracks the tasks, responsibilities, deadlines, and progress of the PCA
 | Define Users | Nicholas | In Progress |
 | User Surveys, Interviews | Nicholas | In Progress |
 | Defined Requirements | Mikhail | Completed |
-| Research on existing Instruction Manuals | Mikhail | In Progress |
+| Research on existing Instruction Manuals | Mikhail | Completed |
 | Presentation Slides | Hayder and Nikolai 50% each | Waiting till others are done |
 
