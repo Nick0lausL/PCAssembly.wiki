@@ -75,6 +75,7 @@ Phase 5 Finalisation:
 - CPU replacement selected as the project task.
 - Research on existing products and their current pros and cons.
 - Survey Research questions and answers obtained by 5 people.
+- We have completed the design of our prototype.
 
 
 
