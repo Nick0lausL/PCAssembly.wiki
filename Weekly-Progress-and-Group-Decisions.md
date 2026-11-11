@@ -16,6 +16,13 @@
 
 - Our Group is now in the phase of making the first visualisation of the project by sketching out with different ways how the project will look like and how it will function.
 - After our group has made sketches of how the project will look like we will test the project with 3-4 people and revise our project idea and visualisations.
+- Creating Slides of our progress.
+
+# Week 4:
+
+- Our group has started the implementation phase of the project idea. This includes the implementation of CSS HTML and JavaScript.
+- After that we will also implement our python code to manage the backend.
+- Then we will test our prototype with 2-3 classmates and make any changes accordingly.
 
 ## Difficulties Encountered
 
