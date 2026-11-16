@@ -15,6 +15,6 @@ This page tracks the tasks, responsibilities, deadlines, and progress of the PCA
 | Defined Requirements | Mikhail | Completed |
 | Research on existing Instruction Manuals | Mikhail | Completed |
 | Sketch and Design how the AR manual will look like | Nicholas | Completed |
-| Presentation Slides | Hayder | In Progress |
+| Presentation Slides | Hayder | Completed |
 | Implementation HTML CSS JavaScript | Nikolai | In progress |
 
