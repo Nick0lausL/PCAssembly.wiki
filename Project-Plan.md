@@ -76,6 +76,8 @@ Phase 5 Finalisation:
 - Research on existing products and their current pros and cons.
 - Survey Research questions and answers obtained by 5 people.
 - We have completed the design of our prototype.
+- We have completed slides for presentation 2.
+- We have documented our Projects Design.
 
 
 
