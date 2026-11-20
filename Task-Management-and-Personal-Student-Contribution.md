@@ -17,4 +17,6 @@ This page tracks the tasks, responsibilities, deadlines, and progress of the PCA
 | Sketch and Design how the AR manual will look like | Nicholas | Completed |
 | Presentation Slides | Hayder | Completed |
 | Implementation HTML CSS JavaScript | Nikolai | In progress |
+| Design Documentation in wiki | Nicholas | Completed |
+| Python Implementation | Mikhail | In Progress |
 
