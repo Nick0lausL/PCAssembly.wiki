@@ -1,6 +1,6 @@
 ## Our design Visual explained
 
-<img width="1754" height="600" alt="image" src="https://github.com/user-attachments/assets/a72ac2f1-f5d3-48c9-a4d5-defe4d931782" />
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/a72ac2f1-f5d3-48c9-a4d5-defe4d931782" />
 
 
 # Our Design consists of 3 screens.
