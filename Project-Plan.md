@@ -78,6 +78,7 @@ Phase 5 Finalisation:
 - We have completed the design of our prototype.
 - We have completed slides for presentation 2.
 - We have documented our Projects Design.
+- We have completed the Implementation of HTML CSS JavaScript and Python.
 
 
 
