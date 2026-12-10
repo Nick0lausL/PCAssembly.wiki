@@ -24,6 +24,12 @@
 - After that we will also implement our python code to manage the backend.
 - Then we will test our prototype with 2-3 classmates and make any changes accordingly.
 
+# Week 9-10:
+
+- Our Group finalised the code with the Feedback from the user tests.
+- We made a metrics evaluation with 10 users and created graphs to show them.
+- We wrote our report for the entire project and we will submit.
+
 ## Difficulties Encountered
 
 - No difficulties have been encountered yet.
