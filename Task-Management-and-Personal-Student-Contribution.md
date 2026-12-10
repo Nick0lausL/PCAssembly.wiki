@@ -24,4 +24,5 @@ This page tracks the tasks, responsibilities, deadlines, and progress of the PCA
 | Create Slides for 3rd Presentation | Hayder | In Progress |
 | Finalise Code | Mikhail | Completed |
 | Make graphs for metrics evaluation | Mikhail | In Progress |
+| Final Report | Group | In progress |
 
