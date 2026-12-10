@@ -8,8 +8,7 @@ This page tracks the tasks, responsibilities, deadlines, and progress of the PCA
 | --- | --- | --- |
 | Git hub repository Creation | Nikolai | Completed |
 | README Documentation | Nicholas | Completed |
-| Wiki Setup | Nicholas | Completed |
-| Wiki Weekly updates | Nicholas | Is done every end of week |
+| Wiki Setup and Updates| Nicholas | Completed |
 | Define Users | Nicholas | Completed |
 | User Surveys, Interviews | Nicholas | Completed |
 | Defined Requirements | Mikhail | Completed |
