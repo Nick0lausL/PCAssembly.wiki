@@ -20,6 +20,8 @@ This page tracks the tasks, responsibilities, deadlines, and progress of the PCA
 | Design Documentation in wiki | Nicholas | Completed |
 | Python Implementation | Mikhail | Completed |
 | Test our Prototype with 3 users | Nicholas | Completed |
-| Use feedback to adapt our code | Group | In Progress |
+| Use feedback to adapt our code | Group | Completed |
 | Create Slides for 3rd Presentation | Hayder | In Progress |
+| Finalise Code | Misha | Completed |
+| Make graphs for metrics evaluation | Misha | In Progress |
 
