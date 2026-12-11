@@ -5,6 +5,8 @@ Welcome to the official Wiki for PCAssembly, this Wiki serves as the central loc
 ## Wiki Navigation
 
 - Design Documentation
+- Final product and Upgrades added 
+- Final product user tests and evaluations
 - Project Plan
 - Prototype and Feedback
 - Research and user Studies
