@@ -22,6 +22,7 @@ This page tracks the tasks, responsibilities, deadlines, and progress of the PCA
 | Use feedback to adapt our code | Group | Completed |
 | Create Slides for 3rd Presentation | Hayder | In Progress |
 | Finalise Code | Mikhail | Completed |
-| Make graphs for metrics evaluation | Mikhail | In Progress |
+| Make graphs for metrics evaluation | Mikhail | Completed |
+| Tested the final code with 10 users | Nicholas and Mikhail | Completed |
 | Final Report | Group | In progress |
 
