@@ -81,4 +81,6 @@ Phase 5 Finalisation:
 - We have completed the Implementation of HTML CSS JavaScript and Python.
 - We tested our prototype and got feedback from 3 people.
 - Implemented improvements to our code according to feedback and finalised code.
+- Tested our final Product with 10 different users and got our evaluations by creating graphs
+- Report done  
 
