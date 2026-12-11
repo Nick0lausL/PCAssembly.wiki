@@ -50,14 +50,20 @@ Phase 5 Finalisation:
 # Functional:
 
 - web-based application
-- main page with a name and a mode selection
-- difficulty selection page in case of 'smart glasses' option selection
-- manual openable using a button that appears on the right side of the screen in case of 'printed manual' option selection, where it is possible to switch back and forth between pages but it takes some time to do that
-- manual is more detailed and always gives full information to the user - instructions, tips, precautions
-- augmented reality is less detailed and gives even less info when used on 'Expert' mode
+- main page with a name and a mode selection.
+- difficulty selection tab (AR mode or manual mode).
+- manual mode is more detailed and always gives full information to the user - instructions, tips.
+- Both modes have safety message pop ups since safety is a big priority while completing tasks.
+- augmented reality is less detailed and gives even less info when used on 'AR-style' mode.
 - for augmented reality, precautions are always displayed in full just like in manual no matter the difficulty mode, and are not possible not to notice
-- augmented reality always displays an appropriate warning if the user is doing the wrong thing
-- finish page shown to the user upon task completion and full reassembling of the PC so it is again functional. Time taken and a 'go back' button are displayed. 
+- augmented reality always displays an appropriate warning if the user is doing the wrong thing.
+- Interactive 2D components are displayed during the replacement procedure as well as a step by step guidance with mini tasks to complete at the top right part of the second screen.
+- A tool inventory tab should also be displayed allowing the users to select the necessary tool in order to complete the current task displayed.
+- For the AR- styled manual there should be highlighted components that help the user with the task completion and understanding of each task making it more enjoyable.
+- The user should have the ability to remove the coolant minigame allowing the user to not stress over cooling the cooler as it might be a distraction or become very annoying for some users.
+- The users should have the ability to pause their current task for any reason giving the users the ability of comfort and flexibility between tasks.  
+- finish page shown to the user upon task completion. Time taken to finish all tasks, amount of errors or wrong tools used and colling time in seconds are displayed as well as a 'back to menu' button.
+
 
 # Non-functional:
 
