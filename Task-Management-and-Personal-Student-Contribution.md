@@ -24,5 +24,6 @@ This page tracks the tasks, responsibilities, deadlines, and progress of the PCA
 | Finalise Code | Mikhail | Completed |
 | Make graphs for metrics evaluation | Mikhail | Completed |
 | Tested the final code with 10 users | Nicholas and Mikhail | Completed |
-| Final Report | Group | In progress |
-
+| Section 1-2 and 7 | Hayder | In progress |
+| Section 3-4 | Nicholas | Completed |
+| Section 5-6 | Mikhail | In progress |
