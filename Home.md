@@ -10,10 +10,8 @@ Welcome to the official Wiki for PCAssembly, this Wiki serves as the central loc
 - Project Plan
 - Prototype and Feedback
 - Research and user Studies
-- Team Roles
 - Task Management and Personal Studies
 - Weekly Progress and Group Decisions
-- Individual Contributions
 
 ## Project Overview
 
