@@ -20,10 +20,10 @@ This page tracks the tasks, responsibilities, deadlines, and progress of the PCA
 | Python Implementation | Mikhail | Completed |
 | Test our Prototype with 3 users | Nicholas | Completed |
 | Use feedback to adapt our code | Group | Completed |
-| Create Slides for 3rd Presentation | Hayder | In Progress |
+| Create Slides for 3rd Presentation | Hayder | Completed |
 | Finalise Code | Mikhail | Completed |
 | Make graphs for metrics evaluation | Mikhail | Completed |
 | Tested the final code with 10 users | Nicholas and Mikhail | Completed |
-| Section 1-2 and 7 | Hayder | In progress |
+| Section 1-2 and 7 | Hayder | Completed |
 | Section 3-4 | Nicholas | Completed |
-| Section 5-6 | Mikhail | In progress |
+| Section 5-6 | Mikhail | Completed |
